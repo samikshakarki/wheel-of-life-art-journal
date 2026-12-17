@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-SITE.example.com/sitemap.xml
+Sitemap: https://samikshakarki.github.io/wheel-of-life-art-journal/sitemap.xml
